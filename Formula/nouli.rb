@@ -8,14 +8,14 @@ class Nouli < Formula
   end
 
   if OS.mac?
-    url "https://github.com/nouli-ai/nouli/releases/download/v0.6.0/nouli-0.6.0-aarch64-apple-darwin.tar.gz"
-    sha256 "3e6957df81acb73337357d30fe65a1ed046d8f3a4973bba6f74f84012e71b19c"
+    url "https://github.com/nouli-ai/nouli/releases/download/v0.6.1/nouli-0.6.1-aarch64-apple-darwin.tar.gz"
+    sha256 "05d4ed03fb74cf4cad7a3641b059b338ea881c29e97477be722b124f0cc6d64c"
   elsif Hardware::CPU.arm?
-    url "https://github.com/nouli-ai/nouli/releases/download/v0.6.0/nouli-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "e30a7618c46cf68a7ae2d24393932fe2185c254df3af2c5267b1b8458a778985"
+    url "https://github.com/nouli-ai/nouli/releases/download/v0.6.1/nouli-0.6.1-aarch64-unknown-linux-gnu.tar.gz"
+    sha256 "3d61fa5bbce7602b6569e4d51d8bf8133d5a2b511d08016476d464247d4c78e7"
   else
-    url "https://github.com/nouli-ai/nouli/releases/download/v0.6.0/nouli-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "d2ad6c36acb0e4fac6bcf27e0e7bb420f095ab4695ffce3df0c7cddd7f746aa4"
+    url "https://github.com/nouli-ai/nouli/releases/download/v0.6.1/nouli-0.6.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "1317487b73a085ba29aa00a59681e479cc21dce0836f2d37c022b43b11e7daef"
   end
 
   def install
